@@ -11,12 +11,17 @@ Entered in the make.fun bounty
 [news-image-20261203](https://make.fun/bounty/news-image-20261203).
 
 The picture carries 36 sourced stories across 7 regions: a strip of
-the day's defining numbers, three large scene cards (the Kyiv
-shopping-centre strike, the Hormuz tanker mine explosion, and the
-Nvidia testimony clash in Washington), nine smaller scene cards, a
-numbered text list, a world map with numbered pins, a UTC timeline of
-reported-at times, and a box naming the stories that were checked and
-excluded because they were not 3 December news.
+the day's defining numbers, thirteen drawn scene cards - three large
+ones (the Kyiv shopping-centre strike, the Hormuz tanker mine
+explosion, and the Nvidia testimony clash in Washington), each with
+a "why it matters" line, and ten smaller ones - a numbered text list
+for the rest, a world map with numbered pins and an enlarged Europe
+inset, a UTC timeline of reported-at times, and a box naming the
+stories that were checked and excluded because they were not
+3 December news.  Every scene card carries an honesty badge:
+CONFIRMED (two or more independent outlets), OFFICIAL (the source
+is the body itself) or REPORTED (a single outlet's report), and
+every card body is a complete mini-article, never cut off.
 
 ## Files
 
